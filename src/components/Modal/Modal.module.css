@@ -1,0 +1,49 @@
+.backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  background-color: rgba(38, 38, 38, 0.3);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow-y: auto;
+}
+
+.modal {
+  position: relative;
+  width: 100%;
+  max-width: 335px;
+  border-radius: 30px;
+  background-color: #fff;
+  padding: 40px 28px;
+  margin: auto;
+}
+
+.closeButton {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  background-color: transparent;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+}
+
+.icon {
+  fill: none;
+  stroke-width: 3px;
+  stroke: #262626;
+}
+
+.closeButton:hover .icon,
+.closeButton:focus-visible .icon {
+  stroke: #fff;
+  fill: #f6b83d;
+}
+
+.closeButton:disabled {
+  opacity: 0.3;
+}

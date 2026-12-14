@@ -1,0 +1,80 @@
+.header {
+  background-color: #f6b83d;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  /* padding: 18px; */
+  width: 100%;
+  margin: 0 auto;
+}
+.logoHeader {
+  display: flex;
+  flex-direction: row;
+  align-items: baseline;
+  width: 76px;
+}
+a.logoHeader {
+  padding: 10px 0;
+  font-size: 20px;
+  line-height: 100%;
+  letter-spacing: -0.04em;
+}
+a.logoHeader svg {
+  display: block;
+  text-align: center;
+
+  width: 14px;
+  height: 12px;
+  margin: 0 1.7px;
+  fill: white;
+}
+.buttonMobile {
+  display: flex;
+  flex-direction: row;
+  justify-content: baseline;
+  align-items: center;
+}
+.buttonProfile {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 100%;
+  background-color: #fff4df;
+}
+.buttonProfile svg {
+  fill: #f6b83d;
+  stroke-width: 2px;
+  stroke: #f6b83d;
+}
+.buttonMenu {
+  stroke-width: 3px;
+  stroke: #fff;
+}
+@media screen and (min-width: 768px) {
+  .logoHeader {
+    width: 106px;
+  }
+  a.logoHeader {
+    font-weight: 800;
+    font-size: 28px;
+  }
+  a.logoHeader svg {
+    width: 19px;
+    height: 17px;
+  }
+  .buttonProfile {
+    width: 50px;
+    height: 50px;
+  }
+  .buttonProfile svg {
+    width: 24px;
+    height: 24px;
+  }
+  .buttonMenu svg {
+    width: 36px;
+    height: 36px;
+  }
+}

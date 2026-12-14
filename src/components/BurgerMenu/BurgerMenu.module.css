@@ -1,0 +1,125 @@
+.overlay {
+  background-color: transparent;
+}
+.burger {
+  display: inline-flex;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: #262626;
+  cursor: pointer;
+}
+.burger.light {
+  color: #fff;
+}
+
+div.menu {
+  position: fixed;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  width: min(218px, 100%);
+  max-width: none;
+  max-height: none;
+  margin: 0;
+  transform: none;
+  border-radius: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 236px 20px 40px;
+  overflow-y: auto;
+  background: #fff;
+  height: 812px;
+}
+div.menu.yellow {
+  background: #f6b83d;
+  color: #fff;
+}
+
+.nav,
+.auth {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.nav {
+  gap: 10px;
+}
+
+.link,
+.primary,
+.secondary {
+  border-radius: 30px;
+  font-size: 14px;
+  line-height: 129%;
+  letter-spacing: -0.03em;
+  font: inherit;
+  text-align: center;
+  text-decoration: none;
+}
+.link {
+  font-weight: 500;
+  color: #262626;
+  border: 1px solid rgba(38, 38, 38, 0.15);
+  padding: 15px 20px;
+  width: 119px;
+  color: inherit;
+  transition: border-color 250;
+}
+.yellow .link {
+  border-color: rgba(255, 255, 255, 0.4);
+}
+.link.active,
+.link:hover {
+  border-color: #f6b83d;
+}
+.yellow .link.active,
+.yellow .link:hover {
+  border-color: #fff;
+}
+
+.primary,
+.secondary {
+  width: 100%;
+  padding: 12px;
+  border: 0;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+.primary {
+  background: #f6b83d;
+  color: #fff;
+}
+.secondary {
+  background: #fff4df;
+  color: #f6b83d;
+}
+.yellow .primary {
+  background: #fff4df;
+  color: #f6b83d;
+}
+.yellow .secondary {
+  background: #fff;
+}
+
+@media (min-width: 768px) {
+  div.menu {
+    width: 374px;
+  }
+  .link,
+  .primary,
+  .secondary {
+    font-size: 16px;
+  }
+  /* на планшеті Log in / Registration лежать у хедері */
+  .auth {
+    display: none;
+  }
+}
+
+@media (min-width: 1280px) {
+  .burger {
+    display: none;
+  }
+}
