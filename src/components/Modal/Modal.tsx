@@ -98,7 +98,7 @@ export default function Modal({
           onClick={handleClose}
           aria-label="Close"
         >
-          <Icon className={css.icon} size={19} name="icon-x" />
+          <Icon className={css.icon} size={32} name="icon-x" />
         </button>
         {children}
       </div>

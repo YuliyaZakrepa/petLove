@@ -223,9 +223,11 @@ a {
 }
 
 section {
-  width: 100%;
-  margin: 0 auto;
-  padding: 10px 0;
+  height: 100dvh; /* рівно висота екрана */
+  display: flex;
+  flex-direction: column;
+  padding: 10px 0; /* ваші верхній і нижній відступи тепер завжди будуть видимі */
+  box-sizing: border-box;
 }
 
 .container {

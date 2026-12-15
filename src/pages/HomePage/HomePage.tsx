@@ -1,4 +1,3 @@
-import Header from "../../components/Header/Header";
 import css from "./HomePage.module.css";
 
 export default function HomePage() {
@@ -6,7 +5,6 @@ export default function HomePage() {
     <section className="section">
       <div className={`container ${css.hero}`}>
         <div className={css.wrapper}>
-          <Header />
           <div className={css.contentHero}>
             <h1 className={css.titleHero}>
               Take good <span>care</span> of your small pets

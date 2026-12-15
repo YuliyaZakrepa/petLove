@@ -19,19 +19,20 @@ div.menu {
   right: 0;
   bottom: 0;
   width: min(218px, 100%);
-  max-width: none;
-  max-height: none;
+  /* max-width: none;
+  max-height: none; */
+  height: 100dhv;
   margin: 0;
   transform: none;
   border-radius: 0;
   display: flex;
-  flex-direction: column;
   justify-content: space-between;
+  flex-direction: column;
   padding: 236px 20px 40px;
   overflow-y: auto;
   background: #fff;
-  height: 812px;
 }
+
 div.menu.yellow {
   background: #f6b83d;
   color: #fff;
@@ -46,7 +47,9 @@ div.menu.yellow {
 .nav {
   gap: 10px;
 }
-
+.auth {
+  gap: 8px;
+}
 .link,
 .primary,
 .secondary {
@@ -59,11 +62,14 @@ div.menu.yellow {
   text-decoration: none;
 }
 .link {
+  display: flex;
+  justify-content: center;
+  align-items: center;
   font-weight: 500;
   color: #262626;
   border: 1px solid rgba(38, 38, 38, 0.15);
-  padding: 15px 20px;
   width: 119px;
+  height: 48px;
   color: inherit;
   transition: border-color 250;
 }
@@ -82,18 +88,30 @@ div.menu.yellow {
 .primary,
 .secondary {
   width: 100%;
-  padding: 12px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 50px;
   border: 0;
   font-weight: 700;
   text-transform: uppercase;
+  padding: 0;
+  flex-shrink: 0;
 }
 .primary {
-  background: #f6b83d;
+  background-color: #f6b83d; /**/
   color: #fff;
+  transition: background-color;
+}
+.primary:hover {
+  background-color: #f9b020;
 }
 .secondary {
   background: #fff4df;
   color: #f6b83d;
+}
+.secondary:hover {
+  background-color: #fbe7c1;
 }
 .yellow .primary {
   background: #fff4df;
@@ -106,19 +124,34 @@ div.menu.yellow {
 @media (min-width: 768px) {
   div.menu {
     width: 374px;
+    padding: 369px 49px 40px;
   }
   .link,
   .primary,
   .secondary {
     font-size: 16px;
   }
-  /* на планшеті Log in / Registration лежать у хедері */
+  .link {
+    width: 120px;
+    height: 50px;
+  }
+  .primary {
+    width: 119px;
+  }
+  .secondary {
+    width: 149px;
+  }
   .auth {
-    display: none;
+    flex-direction: row;
+    width: 100%;
+  }
+  .menu svg {
+    width: 36px;
+    height: 36px;
   }
 }
 
-@media (min-width: 1280px) {
+@media (min-width: 1440px) {
   .burger {
     display: none;
   }

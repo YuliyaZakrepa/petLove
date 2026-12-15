@@ -24,7 +24,7 @@ export default function BurgerMenu({
   const isHome = pathname === "/home";
 
   useEffect(() => {
-    const media = window.matchMedia("(min-width: 1280px)");
+    const media = window.matchMedia("(min-width: 1440px)");
     const handleChange = () => {
       if (media.matches) onClose();
     };

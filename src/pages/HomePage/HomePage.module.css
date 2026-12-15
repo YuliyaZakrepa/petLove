@@ -1,8 +1,9 @@
 .hero {
   display: flex;
   flex-direction: column;
+  align-items: stretch;
   height: 100dvh;
-  width: 100dvw;
+  width: 100%;
 }
 
 .wrapper {
@@ -10,9 +11,10 @@
   background: #f6b83d;
   padding: 18px 20px 50px;
   width: 100%;
+  flex: 1;
 }
 .titleHero {
-  margin-top: 60px;
+  margin-top: 100px;
   font-weight: 700;
   font-size: 50px;
   line-height: 96%;
@@ -34,6 +36,13 @@
   border-radius: 30px;
   width: 100%;
 }
+.heroBottom {
+  display: flex;
+  /* height: 100%; */
+  flex: 1;
+  object-fit: cover;
+  /* min-height: 0; */
+}
 
 @media screen and (min-width: 768px) {
   .wrapper {
@@ -42,7 +51,7 @@
     width: 100%;
   }
   .titleHero {
-    margin-top: 112px;
+    margin-top: 162px;
     font-size: 80px;
   }
   .textHero {

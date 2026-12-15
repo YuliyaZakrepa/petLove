@@ -1,6 +1,7 @@
 import { lazy, Suspense } from "react";
 import { BrowserRouter, Route, Routes } from "react-router-dom";
 import Loader from "./components/Loader/Loader";
+import Layout from "./components/Layout/Layout";
 
 const MainPage = lazy(() => import("./pages/MainPage/MainPage"));
 const HomePage = lazy(() => import("./pages/HomePage/HomePage"));
@@ -10,8 +11,10 @@ export default function App() {
     <BrowserRouter>
       <Suspense fallback={<Loader />}>
         <Routes>
-          <Route path="/" element={<MainPage />} />
-          <Route path="/home" element={<HomePage />} />
+          <Route path="/" element={<Layout />}>
+            <Route index element={<MainPage />} />
+            <Route path="home" element={<HomePage />} />
+          </Route>
         </Routes>
       </Suspense>
     </BrowserRouter>

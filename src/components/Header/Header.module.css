@@ -1,10 +1,9 @@
 .header {
-  background-color: #f6b83d;
+  background-color: transparent;
   display: flex;
   flex-direction: row;
   justify-content: space-between;
   align-items: center;
-  /* padding: 18px; */
   width: 100%;
   margin: 0 auto;
 }
@@ -13,9 +12,9 @@
   flex-direction: row;
   align-items: baseline;
   width: 76px;
+  padding: 10px 0;
 }
 a.logoHeader {
-  padding: 10px 0;
   font-size: 20px;
   line-height: 100%;
   letter-spacing: -0.04em;
@@ -29,11 +28,16 @@ a.logoHeader svg {
   margin: 0 1.7px;
   fill: white;
 }
+.nav,
+.auth {
+  display: none;
+}
 .buttonMobile {
   display: flex;
   flex-direction: row;
   justify-content: baseline;
   align-items: center;
+  gap: 10px;
 }
 .buttonProfile {
   display: flex;
@@ -50,6 +54,7 @@ a.logoHeader svg {
   stroke: #f6b83d;
 }
 .buttonMenu {
+  padding: 0;
   stroke-width: 3px;
   stroke: #fff;
 }
@@ -65,6 +70,9 @@ a.logoHeader svg {
     width: 19px;
     height: 17px;
   }
+  .buttonMobile {
+    gap: 18px;
+  }
   .buttonProfile {
     width: 50px;
     height: 50px;
@@ -76,5 +84,64 @@ a.logoHeader svg {
   .buttonMenu svg {
     width: 36px;
     height: 36px;
+  }
+}
+@media screen and (min-width: 1440px) {
+  .header {
+    justify-content: center;
+  }
+  .buttonMobile {
+    display: none;
+  }
+  .nav {
+    display: flex;
+    flex-direction: row;
+    gap: 8px;
+    margin-left: auto;
+    margin-right: 110px;
+  }
+  .link {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    border-radius: 30px;
+    padding: 15px 20px;
+    height: 50px;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 125%;
+    letter-spacing: -0.03em;
+    color: #fff;
+  }
+  .auth {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+  }
+  .primary,
+  .secondary {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: 700;
+    font-size: 16px;
+    line-height: 125%;
+    letter-spacing: -0.03em;
+    text-transform: uppercase;
+    border-radius: 30px;
+    height: 50px;
+  }
+  .primary {
+    background-color: transparent;
+    width: 119px;
+    color: #fff;
+    border: 1px solid rgba(255, 255, 255, 0.4);
+  }
+  .secondary {
+    width: 149px;
+    background: #fff4df;
+    color: #f6b83d;
   }
 }
