@@ -5,6 +5,7 @@ import Layout from "./components/Layout/Layout";
 
 const MainPage = lazy(() => import("./pages/MainPage/MainPage"));
 const HomePage = lazy(() => import("./pages/HomePage/HomePage"));
+const RegisterPage = lazy(() => import("./pages/RegisterPage/RegisterPage"));
 
 export default function App() {
   return (
@@ -14,6 +15,7 @@ export default function App() {
           <Route path="/" element={<Layout />}>
             <Route index element={<MainPage />} />
             <Route path="home" element={<HomePage />} />
+            <Route path="register" element={<RegisterPage />} />
           </Route>
         </Routes>
       </Suspense>

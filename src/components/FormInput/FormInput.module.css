@@ -1,0 +1,68 @@
+.fieldBox {
+  position: relative;
+}
+.wrapper {
+  position: relative;
+}
+
+.input {
+  width: 100%;
+  height: 42px;
+  padding: 0 70px 0 12px;
+  border: 1px solid rgb(38 38 38 / 15%);
+  border-radius: 30px;
+  outline: none;
+  font: inherit;
+  font-size: 14px;
+}
+
+.input:focus {
+  border-color: #f6b83d;
+}
+
+.input.error {
+  border-color: #ef2447;
+}
+
+.input.success {
+  border-color: #08aa83;
+}
+
+.icons {
+  position: absolute;
+  top: 50%;
+  right: 14px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transform: translateY(-50%);
+}
+
+.eyeBtn {
+  display: flex;
+  padding: 0;
+  border: none;
+  background: none;
+  cursor: pointer;
+}
+
+.crossIcon {
+  color: #ef2447;
+  stroke: #ef2447;
+}
+
+.checkIcon {
+  color: #08aa83;
+  stroke: #08aa83;
+}
+
+.message {
+  position: absolute;
+  top: 100%;
+  left: 12px;
+  color: #ef2447;
+  font-weight: 500;
+  font-size: 6px;
+  line-height: 117%;
+  letter-spacing: -0.03em;
+}

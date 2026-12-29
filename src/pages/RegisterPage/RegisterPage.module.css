@@ -1,0 +1,44 @@
+.imgContainer {
+  border-radius: 30px;
+  background-color: #f6b83d;
+  position: relative;
+  width: 100%;
+  height: 280px;
+  position: relative;
+  background-image: image-set(
+    url("../../assets/registration/rectangle_mob_1x.jpg") 1x,
+    url("../../assets/registration/rectangle_mob_2x.jpg") 2x
+  );
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  margin-bottom: 37px;
+}
+.catImg {
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+.review {
+  display: none;
+}
+.linkText,
+.link {
+  font-weight: 500;
+  text-align: center;
+  font-size: 12px;
+  line-height: 117%;
+  letter-spacing: -0.03em;
+  color: rgba(38, 38, 38, 0.5);
+}
+.link {
+  font-weight: 700;
+  text-decoration: underline;
+  text-decoration-skip-ink: none;
+  color: #f6b83d;
+  margin-left: 2px;
+}
