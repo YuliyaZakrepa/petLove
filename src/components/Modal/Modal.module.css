@@ -35,7 +35,7 @@
 .icon {
   fill: none;
   stroke-width: 3px;
-  stroke: #262626;
+  stroke: var(--close-color, #262626);
 }
 
 .closeButton:hover .icon,

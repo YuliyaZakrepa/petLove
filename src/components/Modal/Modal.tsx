@@ -15,6 +15,7 @@ interface ModalProps {
   children: ReactNode;
   className?: string;
   backdropClassName?: string;
+  closeClassName?: string;
 }
 
 const FOCUSABLE =
@@ -25,6 +26,7 @@ export default function Modal({
   children,
   className,
   backdropClassName,
+  closeClassName,
 }: ModalProps) {
   const modalRef = useRef<HTMLDivElement>(null);
   const navigate = useNavigate();
@@ -94,7 +96,7 @@ export default function Modal({
       <div ref={modalRef} className={`${css.modal} ${className ?? ""}`}>
         <button
           type="button"
-          className={css.closeButton}
+          className={`${css.closeButton} ${closeClassName ?? ""}`}
           onClick={handleClose}
           aria-label="Close"
         >

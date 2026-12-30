@@ -73,6 +73,10 @@ div.menu.yellow {
   color: inherit;
   transition: border-color 250;
 }
+.yellow {
+  --close-color: #fff;
+}
+
 .yellow .link {
   border-color: rgba(255, 255, 255, 0.4);
 }
@@ -114,16 +118,30 @@ div.menu.yellow {
   background-color: #fbe7c1;
 }
 .yellow .primary {
+  border: 1px solid #fff;
+  background: transparent;
+  color: #fff;
+  transition: background-color; /**/
+}
+.yellow .primary:hover,
+.yellow .primary:focus-visible {
+  background-color: #fff4df;
+}
+
+.yellow .secondary {
   background: #fff4df;
   color: #f6b83d;
 }
-.yellow .secondary {
-  background: #fff;
+.yellow .secondary:hover,
+.yellow .secondary:focus-visible {
+  background-color: #fbe7c1;
 }
-
+.yellow .closeWhite {
+  stroke: #fff;
+}
 @media (min-width: 768px) {
   div.menu {
-    width: 374px;
+    min-width: 374px;
     padding: 369px 49px 40px;
   }
   .link,

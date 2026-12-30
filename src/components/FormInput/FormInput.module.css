@@ -15,7 +15,13 @@
   font: inherit;
   font-size: 14px;
 }
-
+.input::placeholder {
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 129%;
+  letter-spacing: -0.03em;
+  color: rgba(38, 38, 38, 0.5);
+}
 .input:focus {
   border-color: #f6b83d;
 }
@@ -62,7 +68,16 @@
   left: 12px;
   color: #ef2447;
   font-weight: 500;
-  font-size: 6px;
+  font-size: 10px;
   line-height: 117%;
   letter-spacing: -0.03em;
+}
+@media screen and (min-width: 768px) {
+  .input {
+    height: 52px;
+  }
+  .input::placeholder {
+    font-size: 16px;
+    line-height: 125%;
+  }
 }

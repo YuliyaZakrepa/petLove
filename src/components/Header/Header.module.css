@@ -1,11 +1,12 @@
 .header {
-  background-color: transparent;
+  background-color: var(--header-btn-bg);
   display: flex;
   flex-direction: row;
   justify-content: space-between;
   align-items: center;
   width: 100%;
   margin: 0 auto;
+  padding: var(--header-padding);
 }
 .logoHeader {
   display: flex;
@@ -18,15 +19,15 @@ a.logoHeader {
   font-size: 20px;
   line-height: 100%;
   letter-spacing: -0.04em;
+  color: var(--header-text);
 }
 a.logoHeader svg {
   display: block;
   text-align: center;
-
   width: 14px;
   height: 12px;
   margin: 0 1.7px;
-  fill: white;
+  fill: var(--header-heart-color);
 }
 .nav,
 .auth {
@@ -35,9 +36,9 @@ a.logoHeader svg {
 .buttonMobile {
   display: flex;
   flex-direction: row;
-  justify-content: baseline;
+
   align-items: center;
-  gap: 10px;
+  gap: 12px;
 }
 .buttonProfile {
   display: flex;
@@ -46,19 +47,49 @@ a.logoHeader svg {
   width: 40px;
   height: 40px;
   border-radius: 100%;
-  background-color: #fff4df;
+  background-color: var(--header-profile-bg);
 }
 .buttonProfile svg {
-  fill: #f6b83d;
+  fill: var(--header-profile-icon);
   stroke-width: 2px;
-  stroke: #f6b83d;
+  stroke: var(--header-profile-icon);
 }
 .buttonMenu {
   padding: 0;
   stroke-width: 3px;
-  stroke: #fff;
+  stroke: var(--header-btn-menu);
+}
+.userName {
+  display: none;
 }
 @media screen and (min-width: 768px) {
+  .logoutBtn {
+    border: 1px solid #fff;
+    background: transparent;
+    color: #fff;
+    transition: background-color; /**/
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 30px;
+
+    font-weight: 700;
+    font-size: 16px;
+    line-height: 125%;
+    letter-spacing: -0.03em;
+    text-transform: uppercase;
+    width: 136px;
+    height: 50px;
+  }
+
+  .logoutBtn:hover,
+  .logoutBtn:focus-visible {
+    background-color: #fff4df;
+  }
+
+  .header {
+    padding: 32px;
+  }
   .logoHeader {
     width: 106px;
   }
@@ -85,13 +116,72 @@ a.logoHeader svg {
     width: 36px;
     height: 36px;
   }
+  .auth {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-left: auto;
+    margin-right: 16px;
+  }
+  .primary,
+  .secondary {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 30px;
+
+    height: 50px;
+    font-weight: 700;
+    font-size: 16px;
+    line-height: 125%;
+    letter-spacing: -0.03em;
+    text-transform: uppercase;
+  }
+  .primary {
+    background-color: #f6b83d;
+    width: 119px;
+    color: #fff;
+    transition: background-color cubic-bezier(0.075, 0.82, 0.165, 1) ease-in; /**/
+  }
+  .primary:hover,
+  .primary:focus-visible {
+    background-color: #f9b020;
+  }
+  .secondary {
+    background-color: #fff4df;
+    color: #f6b83d;
+    width: 149px;
+    transition: background-color cubic-bezier(0.075, 0.82, 0.165, 1) ease-in; /**/
+  }
+  .secondary:hover,
+  .secondary:focus-visible {
+    background-color: #fbe7c1;
+  }
+  .profileLink {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    text-decoration: none;
+    white-space: nowrap;
+  }
+  .userName {
+    display: block;
+    font-weight: 700;
+    font-size: 20px;
+    line-height: 100%;
+    letter-spacing: -0.03em;
+    color: var(--header-color-username);
+  }
 }
 @media screen and (min-width: 1440px) {
   .header {
     justify-content: center;
   }
-  .buttonMobile {
+  .buttonMenu {
     display: none;
+  }
+  .auth {
+    margin-left: 0;
   }
   .nav {
     display: flex;
@@ -113,35 +203,5 @@ a.logoHeader svg {
     line-height: 125%;
     letter-spacing: -0.03em;
     color: #fff;
-  }
-  .auth {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    gap: 8px;
-  }
-  .primary,
-  .secondary {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    font-weight: 700;
-    font-size: 16px;
-    line-height: 125%;
-    letter-spacing: -0.03em;
-    text-transform: uppercase;
-    border-radius: 30px;
-    height: 50px;
-  }
-  .primary {
-    background-color: transparent;
-    width: 119px;
-    color: #fff;
-    border: 1px solid rgba(255, 255, 255, 0.4);
-  }
-  .secondary {
-    width: 149px;
-    background: #fff4df;
-    color: #f6b83d;
   }
 }

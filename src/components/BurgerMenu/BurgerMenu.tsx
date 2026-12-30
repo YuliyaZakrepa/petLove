@@ -37,6 +37,7 @@ export default function BurgerMenu({
       onClose={onClose}
       className={`${css.menu} ${isHome ? "" : css.yellow}`}
       backdropClassName={css.overlay}
+      closeClassName={isHome ? "" : css.closeWhite}
     >
       <nav className={css.nav}>
         {links.map(({ to, label }) => (

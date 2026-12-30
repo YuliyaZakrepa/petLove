@@ -9,7 +9,28 @@ div.headerHome {
 .headerHome > * {
   padding: 0 20px;
 }
+.headerHome {
+  --header-padding: 0;
+  --header-text: #ffffff;
+  --header-btn-bg: transparent;
+  --header-btn-text: #ffffff;
+  --header-btn-menu: #ffffff;
+  --header-profile-bg: #fff4df;
+  --header-profile-icon: #f6b83d;
+  --header-heart-color: #ffffff;
+  --header-color-username: #ffffff;
+}
 
+.headerPage {
+  --header-padding: 24px 0 16px;
+  --header-text: #262626;
+  --header-btn-bg: transparent;
+  --header-btn-text: #ffffff;
+  --header-btn-menu: #262626;
+  --header-profile-bg: #fff4df;
+  --header-profile-icon: #f6b83d;
+  --header-heart-color: #f6b83d;
+}
 @media (min-width: 768px) {
   div.headerHome {
     top: 31px;

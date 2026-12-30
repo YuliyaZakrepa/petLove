@@ -1,6 +1,7 @@
 @import "modern-normalize";
 
 :root {
+  --color-background: rgba(38, 38, 38, 0.05);
   --color-white: #fff;
   --color-main: #262626;
 
@@ -176,7 +177,7 @@ body {
   min-height: 100vh;
   min-height: 100dvh;
   margin: 0;
-  background-color: var(--color-white);
+  background-color: var(--color-background);
   color: var(--color-main);
   font-size: var(--font-size-main);
   font-weight: var(--font-weight-medium);

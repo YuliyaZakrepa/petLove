@@ -1,5 +1,5 @@
 import css from "./RegisterPage.module.css";
-import { Link } from "react-router-dom";
+
 import catMob1x from "../../assets/registration/cat_mob_1x.png";
 import catMob2x from "../../assets/registration/cat_mob_2x.png";
 import catTab1x from "../../assets/registration/cat_tab_1x.png";
@@ -38,9 +38,12 @@ export default function RegisterPage() {
             />
           </div>
           <div className={css.aboutCatContainer}>
-            <p className={css.catName}>
-              <span>Jack</span>Birthday: <span>18.10.2021</span>
-            </p>
+            <div className={css.catName}>
+              <span className={css.name}>Jack</span>
+              <p>
+                Birthday:<span>18.10.2021</span>
+              </p>
+            </div>
             <p className={css.text}>
               Jack is a gray Persian cat with green eyes. He loves to be
               pampered and groomed, and enjoys playing with toys.
@@ -49,12 +52,6 @@ export default function RegisterPage() {
         </div>
       </div>
       <RegistrationForm />
-      <p className={css.linkText}>
-        Already have an account?
-        <Link to="/login" className={css.link}>
-          Login
-        </Link>
-      </p>
     </div>
   );
 }

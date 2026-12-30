@@ -1,5 +1,11 @@
 import { useState } from "react";
-import { Link, NavLink } from "react-router-dom";
+
+import { useMutation, useQueryClient } from "@tanstack/react-query";
+import { Link, NavLink, useNavigate } from "react-router-dom";
+import { logoutUser } from "../../api/auth";
+import { clearToken } from "../../api/api";
+import { useCurrentUser } from "../../hooks/useCurrentUser";
+
 import css from "./Header.module.css";
 import Logo from "../Logo/Logo";
 import Icon from "../Icon/Icon";
@@ -13,10 +19,21 @@ const links = [
 
 export default function Header() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
+  const navigate = useNavigate();
+  const queryClient = useQueryClient();
+  const { data: user, isLoading } = useCurrentUser();
+  const isLoggedIn = Boolean(user) || isLoading;
 
-  // тимчасово, поки немає авторизації
-  const isLoggedIn = false;
-  const handleLogout = () => {};
+  const { mutate: logout, isPending } = useMutation({
+    mutationFn: logoutUser,
+    onSettled: () => {
+      clearToken();
+      queryClient.setQueryData(["currentUser"], null);
+      navigate("/home");
+    },
+  });
+
+  const handleLogout = () => logout();
 
   return (
     <header className={css.header}>
@@ -42,6 +59,7 @@ export default function Header() {
             type="button"
             className={css.logoutBtn}
             onClick={handleLogout}
+            disabled={isPending}
           >
             Log out
           </button>
@@ -59,13 +77,12 @@ export default function Header() {
 
       <div className={css.buttonMobile}>
         {isLoggedIn && (
-          <button
-            type="button"
-            className={css.buttonProfile}
-            aria-label="Profile"
-          >
-            <Icon size={20} name="icon-user" />
-          </button>
+          <Link to="/profile" className={css.profileLink} aria-label="Profile">
+            <span className={css.buttonProfile}>
+              <Icon size={20} name="icon-user" />
+            </span>
+            <span className={css.userName}>{user?.name}</span>
+          </Link>
         )}
         <button
           type="button"
