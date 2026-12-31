@@ -8,7 +8,7 @@
 .input {
   width: 100%;
   height: 42px;
-  padding: 0 70px 0 12px;
+  padding: 12px;
   border: 1px solid rgb(38 38 38 / 15%);
   border-radius: 30px;
   outline: none;
@@ -71,6 +71,14 @@
   font-size: 10px;
   line-height: 117%;
   letter-spacing: -0.03em;
+}
+.successMessage {
+  padding-left: 14px;
+  font-weight: 500;
+  font-size: 10px;
+  line-height: 143%;
+  letter-spacing: -0.03em;
+  color: #08aa83;
 }
 @media screen and (min-width: 768px) {
   .input {

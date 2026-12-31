@@ -169,7 +169,7 @@ div.menu.yellow {
   }
 }
 
-@media (min-width: 1440px) {
+@media (min-width: 1280px) {
   .burger {
     display: none;
   }

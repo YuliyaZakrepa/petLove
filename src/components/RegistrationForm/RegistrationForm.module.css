@@ -27,26 +27,7 @@
   gap: 10px;
   width: 100%;
 }
-/* .field {
-  border: 1px solid rgba(38, 38, 38, 0.15);
-  border-radius: 30px;
-  padding: 12px 12px;
-  width: 100%;
-  height: 42px;
-  transition: border-color cubic-bezier(10) ease-in; 
-}
-.field:hover,
-.field:focus-visible {
-  outline: none;
-  border-color: #f6b83d;
-}*/
-/* .field::placeholder {
-  font-weight: 500;
-  font-size: 14px;
-  line-height: 129%;
-  letter-spacing: -0.03em;
-  color: rgba(38, 38, 38, 0.5);
-} */
+
 .passwordWrapper {
   position: relative;
 }
@@ -131,13 +112,41 @@
     line-height: 125%;
     margin: 16px 0 16px;
   }
-  /* .field::placeholder {
-    font-size: 16px;
-    line-height: 125%;
-  } */
+
   .linkText,
   .link {
+    font-weight: 700;
     font-size: 14px;
     line-height: 143%;
+  }
+}
+@media screen and (min-width: 1280px) {
+  .registrationContainer {
+    flex: 0 0 calc(50% - 16px);
+    min-height: 654px;
+    padding: 77px 84px;
+    border-radius: 60px;
+    background-color: #fff;
+  }
+  .registrationContainer h1 {
+    margin-bottom: 16px;
+    font-size: 54px;
+    line-height: 1;
+  }
+  .registrationContainer .text {
+    margin-bottom: 32px;
+    font-size: 18px;
+  }
+  .formContainer {
+    width: 100%;
+    max-width: none;
+    margin: 0;
+    padding: 0;
+    gap: 16px;
+  }
+  .submitBtn {
+    width: 100%;
+    height: 52px;
+    margin-top: 16px;
   }
 }

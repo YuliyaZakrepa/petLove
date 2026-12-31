@@ -74,7 +74,7 @@ export default function RegistrationForm() {
       <h1>Registration</h1>
       <p className={css.text}>Thank you for your interest in our platform.</p>
 
-      {isPending && <Loader />}
+      {isPending && <Loader overlay />}
       <FormProvider {...methods}>
         <form
           className={css.formContainer}
@@ -87,6 +87,7 @@ export default function RegistrationForm() {
             name="password"
             type="password"
             placeholder="Password"
+            successMessage="Passwords match"
             deps={
               touchedFields.confirm_password ? "confirm_password" : undefined
             }
@@ -95,6 +96,7 @@ export default function RegistrationForm() {
             name="confirm_password"
             type="password"
             placeholder="Confirm password"
+            successMessage="Passwords match"
           />
 
           <button type="submit" className={css.submitBtn} disabled={isPending}>

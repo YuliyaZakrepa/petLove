@@ -96,3 +96,32 @@
     color: rgba(38, 38, 38, 0.8);
   }
 }
+@media screen and (min-width: 1280px) {
+  .loginPage {
+    width: 100%;
+    display: flex;
+    align-items: stretch;
+    gap: 32px;
+  }
+  .imgContainer {
+    flex: 0 0 calc(50% - 16px);
+    background-image: image-set(
+      url("../../assets/registration/rectangle_desk_1x.png") 1x,
+      url("../../assets/registration/rectangle_desk_2x.png") 2x
+    );
+    height: auto;
+    margin-bottom: 0;
+  }
+  .catImg {
+    left: 40px;
+    width: 512px;
+    height: 660px;
+    max-width: none;
+    object-fit: contain;
+    object-position: bottom;
+  }
+  .review {
+    left: 64px;
+    bottom: 96px;
+  }
+}

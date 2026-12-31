@@ -36,7 +36,7 @@ export default function Header() {
   const handleLogout = () => logout();
 
   return (
-    <header className={css.header}>
+    <header className={`contsiner ${css.header}`}>
       <Logo className={css.logoHeader} />
 
       <nav className={css.nav}>

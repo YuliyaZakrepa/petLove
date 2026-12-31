@@ -1,3 +1,11 @@
+.overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: grid;
+  place-items: center;
+  background: rgba(38, 38, 38, 0.6);
+}
 .loader {
   position: relative;
   display: grid;

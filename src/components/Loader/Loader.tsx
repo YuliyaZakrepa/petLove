@@ -3,9 +3,10 @@ import css from "./Loader.module.css";
 
 interface LoaderProps {
   onDone?: () => void;
+  overlay?: boolean;
 }
 
-export default function Loader({ onDone }: LoaderProps) {
+export default function Loader({ onDone, overlay }: LoaderProps) {
   const [percent, setPercent] = useState(0);
 
   useEffect(() => {
@@ -17,10 +18,12 @@ export default function Loader({ onDone }: LoaderProps) {
     return () => clearTimeout(timer);
   }, [percent, onDone]);
 
-  return (
+  const loader = (
     <div className={css.loader}>
       <div className={css.ring} />
       <span className={css.percent}>{percent}%</span>
     </div>
   );
+
+  return overlay ? <div className={css.overlay}>{loader}</div> : loader;
 }

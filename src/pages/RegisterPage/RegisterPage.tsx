@@ -14,7 +14,7 @@ export default function RegisterPage() {
       <div className={css.imgContainer}>
         <picture className={css.registrationImg}>
           <source
-            media="(min-width: 1440px)"
+            media="(min-width: 1280px)"
             srcSet={`${catDesk1x} 1x, ${catDesk2x} 2x`}
           />
           <source

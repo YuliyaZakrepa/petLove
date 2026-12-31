@@ -8,6 +8,7 @@ interface FormInputProps {
   placeholder: string;
   type?: string;
   deps?: string;
+  successMessage?: string;
 }
 
 export default function FormInput({
@@ -15,7 +16,9 @@ export default function FormInput({
   placeholder,
   type = "text",
   deps,
+  successMessage,
 }: FormInputProps) {
+  const [isFocused, setIsFocused] = useState(false);
   const { register, control } = useFormContext();
   const { errors, touchedFields, isSubmitted } = useFormState({
     control,
@@ -24,15 +27,21 @@ export default function FormInput({
   const value = useWatch({ control, name });
   const [show, setShow] = useState(false);
   const fieldError = errors[name]?.message as string | undefined;
-  const error = value || isSubmitted ? fieldError : undefined;
+  const canShowError = isSubmitted || (!isFocused && Boolean(value));
+  const error = canShowError ? fieldError : undefined;
 
   const isPassword = type === "password";
   const isSuccess =
-    !error && Boolean(value) && Boolean(touchedFields[name] || isSubmitted);
+    !fieldError &&
+    Boolean(value) &&
+    Boolean(touchedFields[name] || isSubmitted);
   const status = error ? css.error : isSuccess ? css.success : "";
-
   return (
-    <div className={css.fieldBox}>
+    <div
+      className={css.fieldBox}
+      onFocus={() => setIsFocused(true)}
+      onBlur={() => setIsFocused(false)}
+    >
       <div className={css.wrapper}>
         <input
           {...register(name, { deps })}
@@ -62,6 +71,9 @@ export default function FormInput({
         </div>
       </div>
       {error && <span className={css.message}>{error}</span>}
+      {isSuccess && successMessage && (
+        <span className={css.successMessage}>{successMessage}</span>
+      )}
     </div>
   );
 }

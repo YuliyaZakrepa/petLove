@@ -1,6 +1,6 @@
 import { useQuery } from "@tanstack/react-query";
 import axios from "axios";
-import { getCurrentUser } from "../api/auth";
+import { getCurrentUser } from "../api/user";
 import { clearToken } from "../api/api";
 
 export function useCurrentUser() {
